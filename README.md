@@ -1,34 +1,38 @@
-# Hi, I’m Nafee “Nate” J.
+# Hi, I'm Nate 👋
 
-**Cloud Engineer | Azure & Windows Infrastructure**
+**Cloud & Windows Infrastructure | Cybersecurity Operations | Vulnerability Management & RMF**
 
-I have over six years of experience in IT, supporting Azure infrastructure, Windows systems, and security operations.
+I'm an IT professional with hands-on experience in Azure cloud infrastructure, Windows Server, identity administration, patching, monitoring, and PowerShell. **LabsByNateJ** is my professional technical portfolio: a place to document what I've built, how I validated it, and what I learned.
 
-I created **LabsByNateJ** to document hands-on projects, share troubleshooting notes, and keep building my skills.
+My current focus is applying that infrastructure background to vulnerability management, remediation, NIST RMF, and security compliance.
 
-## Technical Background
+## Technical focus
 
-| Area | Technologies |
+| Domain | Technologies and practice |
 |---|---|
-| Cloud | Azure Virtual Machines, Azure Monitor |
-| Systems | Windows Server, Active Directory |
-| Identity & Access | Entra ID, users and groups, Azure RBAC |
-| Security Monitoring | Microsoft Sentinel, Log Analytics, KQL, Defender |
-| Backup & Recovery | Azure Site Recovery |
-| Automation | PowerShell — basic administration and scripting |
+| Cloud | Azure VMs, networking, Azure Monitor, governance |
+| Enterprise infrastructure | Windows Server, Active Directory, DNS, Hyper-V |
+| Identity | Microsoft Entra ID, Azure RBAC, policy administration |
+| Security operations | Vulnerability assessment, patching, logging, remediation workflows |
+| Automation | PowerShell, Azure automation |
+| Developing | Nessus, NIST SP 800-53, RMF/eMASS concepts, risk reporting |
 
-## Projects & Documentation
+## Featured projects
 
-**[LabsByNateJ Portfolio](https://labsbynatej.com)**  
-My professional background, projects, and learning notes.
+- **[AFYSystems — Enterprise Infrastructure & Cybersecurity Lab](https://github.com/LabsByNateJ/AFYSystems)** — Hyper-V Windows lab under construction. Its working repository is private while infrastructure and security projects are validated.
+- **[Azure Spot VM Snapshot Automation](https://github.com/LabsByNateJ/spotvm-snapshot-automation)** — Azure automation project.
+- **[Professional website](https://labsbynatej.com)** — Background, portfolio, and technical documentation.
 
-**[AFYCloud](https://github.com/LabsByNateJ/AFYCloud)**  
-Azure project code and documentation, including [Spot VM Snapshot Automation](https://github.com/LabsByNateJ/AFYCloud/tree/main/projects/spot-vm-snapshots), an existing Python Azure Functions and Bicep implementation under review.
+## AFYSystems cybersecurity roadmap
 
-## Currently Building
+1. Enterprise Vulnerability Assessment
+2. Vulnerability Risk Prioritization
+3. Vulnerability Remediation Management
+4. NIST SP 800-53 Security Control Assessment
+5. RMF Authorization & eMASS Simulation
+6. Executive Security Reporting Dashboard
 
-- **AFYSystems:** Windows enterprise lab covering Active Directory, DNS, file services, administration tools, and centralized updates.
-- **AFYCloud:** Azure networking, identity, compute, monitoring, and storage labs supporting my **AZ-104** preparation.
+*These are planned hands-on projects, not completed engagements. Evidence and reports will be published after validation and sanitization.*
 
 ## Certifications
 
@@ -40,8 +44,6 @@ Azure project code and documentation, including [Spot VM Snapshot Automation](ht
 
 ## Connect
 
-[Website](https://labsbynatej.com) · [LinkedIn](https://www.linkedin.com/in/natejumriyani)
+[Portfolio](https://labsbynatej.com) · [LinkedIn](https://www.linkedin.com/in/natejumriyani)
 
----
-
-*Build. Document. Share.*
+*Build. Validate. Document. Share.*
