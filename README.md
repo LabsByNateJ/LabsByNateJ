@@ -19,9 +19,12 @@ My current focus is applying that infrastructure background to vulnerability man
 
 ## Featured projects
 
-- **[AFYSystems — Enterprise Infrastructure & Cybersecurity Lab](https://github.com/LabsByNateJ/AFYSystems)** — Hyper-V Windows lab under construction. Its working repository is private while infrastructure and security projects are validated.
-- **[Azure Spot VM Snapshot Automation](https://github.com/LabsByNateJ/spotvm-snapshot-automation)** — Azure automation project.
-- **[Professional website](https://labsbynatej.com)** — Background, portfolio, and technical documentation.
+| Project | Focus and status |
+|---|---|
+| **AFYSystems — Enterprise Cybersecurity Lab** | Windows infrastructure, Nessus, vulnerability management, and RMF. Private working repository; sanitized case studies will be published after validation. |
+| **[AFYCloud](https://github.com/LabsByNateJ/AFYCloud)** | Azure infrastructure, monitoring, governance, and automation. Implementation and validation are tracked individually. |
+| **[Spot VM Snapshot Automation](https://github.com/LabsByNateJ/AFYCloud/tree/main/projects/spot-vm-snapshots)** | Python Azure Functions and Bicep source; deployment validation pending. |
+| **[Professional portfolio](https://labsbynatej.com)** | Selected projects, technical documentation, and professional background. |
 
 ## AFYSystems cybersecurity roadmap
 
