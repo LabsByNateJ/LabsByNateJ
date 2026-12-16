@@ -1,10 +1,11 @@
 # Hi, I'm Nate 👋
 
-**Cloud & Windows Infrastructure | Cybersecurity Operations | Vulnerability Management & RMF**
+Cybersecurity | Vulnerability Management | RMF & Security Compliance | Cloud Infrastructure
 
-I'm an IT professional with hands-on experience in Azure cloud infrastructure, Windows Server, identity administration, patching, monitoring, and PowerShell. **LabsByNateJ** is my professional technical portfolio: a place to document what I've built, how I validated it, and what I learned.
+I'm an IT professional with over six years of experience in enterprise IT, Azure Government, Windows infrastructure, security monitoring, vulnerability remediation, and RMF/ATO support.
+LabsByNateJ is my technical portfolio, where I document hands-on projects, implementation procedures, troubleshooting, validation, and lessons learned.
 
-My current focus is applying that infrastructure background to vulnerability management, remediation, NIST RMF, and security compliance.
+My current focus is expanding my expertise in vulnerability management, security compliance, continuous monitoring, and risk management.
 
 ## Technical focus
 
